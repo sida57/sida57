@@ -1,5 +1,10 @@
-## Hi there 👋
+## sida57 👋
+Repositori ini dibuat sebagai tempat terpusat untuk menyimpan dan mengelola catatan penting. Manfaat yang bisa Anda dapatkan:
+* **Arsip Digital**: Mencatat berbagai pengingat, ide, dan informasi penting di satu tempat.
+* **Akses Mudah**: Semua dokumentasi dapat diakses kapan saja dan di mana saja.
+* **Kolaborasi**: Cocok digunakan oleh tim untuk mencatat tugas, ide, atau hal-hal yang perlu diingat bersama.
 
+Tujuannya adalah untuk memastikan tidak ada informasi penting yang terlupa.
 <!--
 **sida57/sida57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
